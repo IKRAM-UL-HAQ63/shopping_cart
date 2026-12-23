@@ -19,7 +19,7 @@ class _ProductListScreenState extends State<ProductListScreen> {
     'Orange',
     'Grapes',
     'Banana',
-    'Chery',
+    'Cherry',
     'Peach',
     'Mixed Fruit Basket',
   ];
