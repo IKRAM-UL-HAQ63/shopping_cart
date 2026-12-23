@@ -221,8 +221,8 @@ class _CartScreenState extends State<CartScreen> {
                 child: Column(
                   children: [
                     ReusableWidget(title: 'Sub Total', value: r'$'+value.getTotalPrice().toStringAsFixed(2),),
-                    ReusableWidget(title: 'Discout 5%', value: r'$'+'20',),
-                    ReusableWidget(title: 'Total', value: r'$'+value.getTotalPrice().toStringAsFixed(2),)
+                    ReusableWidget(title: 'Discount 5%', value: r'$'+(value.getTotalPrice()*0.05).toStringAsFixed(2),),
+                    ReusableWidget(title: 'Total', value: r'$'+(value.getTotalPrice()*0.95).toStringAsFixed(2),)
                   ],
                 ),
               );
